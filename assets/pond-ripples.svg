@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Dark pond ripples</title>
+<desc id="desc">Layered green pond ripples on a dark background.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06110d"/><stop offset=".5" stop-color="#0c2a1d"/><stop offset="1" stop-color="#030806"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#1ed760" stop-opacity=".38"/><stop offset="1" stop-color="#1ed760" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="220" fill="url(#bg)"/>
+<ellipse cx="790" cy="105" rx="230" ry="80" fill="url(#glow)"/>
+<g fill="none" stroke="#1ed760" opacity=".72">
+  <ellipse cx="790" cy="105" rx="66" ry="18" stroke-width="2"/>
+  <ellipse cx="790" cy="105" rx="115" ry="31" stroke-width="2"/>
+  <ellipse cx="790" cy="105" rx="172" ry="47" stroke-width="1.6"/>
+  <ellipse cx="790" cy="105" rx="240" ry="67" stroke-width="1.2"/>
+  <ellipse cx="790" cy="105" rx="330" ry="91" stroke-width=".8" opacity=".7"/>
+</g>
+<g fill="none" stroke="#a6ffcb" opacity=".22">
+  <path d="M0 166 C180 126 290 205 450 162 S720 115 900 154 S1080 184 1200 145"/>
+  <path d="M0 187 C180 147 290 226 450 183 S720 136 900 175 S1080 205 1200 166"/>
+</g>
+</svg>
