@@ -1,8 +1,10 @@
-<!-- GitHub profile README: Markdown + sanitized HTML + repository-hosted images only. -->
+<!-- GitHub profile README: static Markdown + sanitized HTML + repository-hosted PNG/GIF assets. -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-wallpaper.jpg" width="100%" alt="Reze artwork from Chainsaw Man" />
+<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-spotify-banner.png" width="100%" alt="Reze wallpaper with a Spotify-style lo-fi player. Click to open the soundtrack on Spotify." />
+</a>
 
 <br />
 
@@ -14,50 +16,9 @@
 
 <br />
 
-<b>growth systems · product experiments · useful software</b>
-
-<br /><br />
-
-<a href="https://github.com/D8v1d777">GitHub</a>
-&nbsp; · &nbsp;
-<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">play lo-fi</a>
+<sub>growth systems · product experiments · useful software</sub>
 
 </div>
-
-<br />
-
-<table width="100%" border="1" bordercolor="#1ed760" cellpadding="14" cellspacing="0" bgcolor="#081c15">
-<tr>
-<td>
-
-<div align="center">
-
-<b>◉  NOW PLAYING</b>
-<br />
-<sub>anime lo-fi beats · 24/7 mood</sub>
-
-</div>
-
-<table width="100%" cellpadding="10" cellspacing="0">
-<tr>
-<td width="112" valign="middle">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-nocap.svg" width="104" alt="NOCAP AI album cover with vinyl disc" />
-</td>
-<td valign="middle">
-<b>NO CAP / NO SLEEP</b><br />
-<sub>D8v1d777 · late-night build session</sub><br /><br />
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/progress.svg" width="100%" height="18" alt="Playback progress" /><br />
-<sub>02:14 ━━━━━━━━━━━━━━━ 03:42</sub>
-</td>
-<td width="120" align="center" valign="middle">
-<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9"><b>▶ PLAY<br />ON SPOTIFY</b></a>
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
-</table>
 
 <br />
 
@@ -71,7 +32,7 @@
 <tr>
 <td width="50%" valign="top" bgcolor="#0b1712">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-nocap.svg" width="100%" alt="NOCAP AI album cover with vinyl disc" />
+<a href="https://github.com/D8v1d777/nocap-ai"><img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/png/album-nocap.png" width="100%" alt="NOCAP album cover with vinyl disc" /></a>
 
 <b>NOCAP AI</b><br />
 <sub>AI product experiments and growth ideas.</sub><br /><br />
@@ -80,7 +41,7 @@
 </td>
 <td width="50%" valign="top" bgcolor="#0b1712">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-duet.svg" width="100%" alt="DUET album cover with vinyl disc" />
+<a href="https://github.com/D8v1d777/Duet."><img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/png/album-duet.png" width="100%" alt="DUET album cover with vinyl disc" /></a>
 
 <b>DUET.</b><br />
 <sub>A visual web experience for discovering style.</sub><br /><br />
@@ -91,7 +52,7 @@
 <tr>
 <td width="50%" valign="top" bgcolor="#0b1712">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-kaagaz.svg" width="100%" alt="KAAGAZ VAULT album cover with vinyl disc" />
+<a href="https://github.com/D8v1d777/KAAGAZ-VAULT"><img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/png/album-kaagaz.png" width="100%" alt="KAAGAZ album cover with vinyl disc" /></a>
 
 <b>KAAGAZ VAULT</b><br />
 <sub>A focused vault for keeping important information organized.</sub><br /><br />
@@ -100,7 +61,7 @@
 </td>
 <td width="50%" valign="top" bgcolor="#0b1712">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-raven.svg" width="100%" alt="RAVEN album cover with vinyl disc" />
+<a href="https://github.com/D8v1d777/RAVEN"><img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/png/album-raven.png" width="100%" alt="RAVEN album cover with vinyl disc" /></a>
 
 <b>RAVEN</b><br />
 <sub>One of the darker experiments in the archive.</sub><br /><br />
@@ -136,6 +97,12 @@ I build growth systems, product experiments, and useful software. I care about c
 
 <div align="center">
 
-<sub>the profile is static by design; the play control opens the soundtrack on Spotify because GitHub does not run audio, JavaScript, CSS, or iframe embeds inside READMEs.</sub>
+<a href="https://github.com/D8v1d777">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">play lo-fi on Spotify</a>
+
+<br /><br />
+
+<sub>The banner is a static composite because GitHub does not run page backgrounds, CSS, JavaScript, audio, autoplay, or iframe embeds inside profile READMEs.</sub>
 
 </div>
