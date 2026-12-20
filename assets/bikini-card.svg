@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="t d">
+<title id="t">Bikini — editorial commerce experience</title><desc id="d">A warm editorial storefront study with minimal typography, sculptural forms, and a product collection layout.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee9df"/><stop offset="1" stop-color="#cfc5b6"/></linearGradient><linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f0e6"/><stop offset=".55" stop-color="#a6b0a7"/><stop offset="1" stop-color="#5b6d6a"/></linearGradient><radialGradient id="sun"><stop stop-color="#f6d3a3"/><stop offset="1" stop-color="#d99e79" stop-opacity="0"/></radialGradient></defs>
+<rect width="920" height="340" rx="22" fill="url(#bg)"/><circle cx="722" cy="122" r="150" fill="url(#sun)"/>
+<text x="42" y="55" font-family="Arial,sans-serif" font-size="12" fill="#666960" letter-spacing="4">DIGITAL STOREFRONT / EDITORIAL COMMERCE</text>
+<text x="40" y="139" font-family="Georgia,serif" font-size="72" fill="#202c2a" letter-spacing="-3">SOLUN</text>
+<text x="45" y="176" font-family="Arial,sans-serif" font-size="16" fill="#5c625b">A considered world, made to be explored.</text>
+<path d="M45 216H330" stroke="#aaa79c"/><text x="45" y="247" font-family="Arial,sans-serif" font-size="11" fill="#666960" letter-spacing="2.2">COLLECTIONS · PRODUCT · CART · WISHLIST</text>
+<g transform="translate(421 34)"><rect width="445" height="272" rx="14" fill="#f7f4ed" stroke="#c5bdb1"/><rect x="15" y="15" width="415" height="27" rx="4" fill="#e8e2d7"/><text x="30" y="33" font-family="Arial,sans-serif" font-size="10" fill="#51594f" letter-spacing="2">SOLUN / SUMMER STUDY</text>
+<rect x="15" y="55" width="196" height="201" rx="7" fill="#bcc4b9"/><path d="M15 212C72 146 128 160 211 95V256H15Z" fill="#6d8278"/><path d="M15 235C89 196 126 205 211 165V256H15Z" fill="#465e59"/><circle cx="151" cy="103" r="27" fill="#e7c6a4" opacity=".9"/>
+<rect x="225" y="55" width="205" height="201" rx="7" fill="#d8bda9"/><path d="M225 209C270 174 321 124 430 89V256H225Z" fill="#9b7466"/><path d="M250 168C292 109 338 104 392 120C412 126 426 151 430 177V256H225Z" fill="url(#silk)"/>
+<text x="30" y="75" font-family="Arial,sans-serif" font-size="9" fill="#f6f4ed" letter-spacing="1">01 / COLLECTION</text><text x="241" y="75" font-family="Arial,sans-serif" font-size="9" fill="#f6f4ed" letter-spacing="1">02 / OBJECT</text></g>
+</svg>

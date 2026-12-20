@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="t d">
+<title id="t">Duet — native log workspace</title><desc id="d">An editorial dark interface study with a live log stream, search field, and cobalt signal trace.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b10"/><stop offset="1" stop-color="#111d2d"/></linearGradient><linearGradient id="blue"><stop stop-color="#4bd7ff"/><stop offset="1" stop-color="#5575ff"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ba5c7" stroke-opacity=".08"/></pattern></defs>
+<rect width="920" height="340" rx="22" fill="url(#bg)"/><rect width="920" height="340" rx="22" fill="url(#grid)"/>
+<text x="42" y="58" font-family="Arial,sans-serif" font-size="14" fill="#7f9ab9" letter-spacing="4">NATIVE DESKTOP / OBSERVABILITY</text>
+<text x="40" y="142" font-family="Arial,sans-serif" font-size="70" font-weight="700" fill="#f2f6fb" letter-spacing="-4">DUET<span fill="#61cfff">.</span></text>
+<text x="45" y="178" font-family="Arial,sans-serif" font-size="17" fill="#a7b5c8">Find the signal inside the noise.</text>
+<path d="M45 217H345" stroke="#294056"/><text x="45" y="248" font-family="monospace" font-size="11" fill="#6f8ba8" letter-spacing="2">READ · FILTER · TRACE · UNDERSTAND</text>
+<rect x="398" y="38" width="484" height="264" rx="12" fill="#0b111a" stroke="#34445a"/>
+<path d="M398 75H882" stroke="#34445a"/><circle cx="421" cy="57" r="4" fill="#ff7e79"/><circle cx="437" cy="57" r="4" fill="#e9c46a"/><circle cx="453" cy="57" r="4" fill="#73c8a4"/>
+<text x="476" y="61" font-family="monospace" font-size="10" fill="#7f94aa">SESSION / SYSTEM.LOG</text>
+<rect x="420" y="91" width="440" height="29" rx="5" fill="#15243a" stroke="#31567b"/><text x="435" y="110" font-family="monospace" font-size="11" fill="#a9c2de">⌕  Search events, patterns, or messages…</text>
+<g font-family="monospace" font-size="11"><text x="426" y="148" fill="#6d8298">09:41:02</text><text x="500" y="148" fill="#64d5ad">INFO</text><text x="548" y="148" fill="#c4d0df">indexer ready · 248,192 lines</text><text x="426" y="176" fill="#6d8298">09:41:03</text><text x="500" y="176" fill="#e9c46a">WARN</text><text x="548" y="176" fill="#c4d0df">buffer pressure above threshold</text><text x="426" y="204" fill="#6d8298">09:41:04</text><text x="500" y="204" fill="#64d5ad">INFO</text><text x="548" y="204" fill="#c4d0df">stream resumed · worker 02</text><text x="426" y="232" fill="#6d8298">09:41:05</text><text x="500" y="232" fill="#e88787">ERROR</text><text x="548" y="232" fill="#c4d0df">connection reset by peer</text></g>
+<path d="M420 270H860" stroke="#25374a"/><path d="M420 283L460 283L474 277L486 289L503 261L518 285L536 280L549 268L563 283L591 283L604 276L617 285L631 253L644 283L665 283L681 269L695 283L721 283L734 276L746 284L770 269L782 283L860 283" fill="none" stroke="url(#blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

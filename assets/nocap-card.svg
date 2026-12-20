@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="t d">
+<title id="t">NoCap AI — offline scam awareness</title><desc id="d">A clean cybersecurity identity with a protective shield, message fragment, and forensic signal marks.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101d"/><stop offset="1" stop-color="#122c4a"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56d7f5"/><stop offset="1" stop-color="#4b76ff"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#97c8e9" stroke-opacity=".07"/></pattern></defs>
+<rect width="920" height="340" rx="22" fill="url(#bg)"/><rect width="920" height="340" rx="22" fill="url(#g)"/>
+<text x="42" y="55" font-family="Arial,sans-serif" font-size="12" fill="#8caac6" letter-spacing="4">MOBILE / PRIVACY / TRUST</text>
+<text x="40" y="145" font-family="Arial,sans-serif" font-size="67" font-weight="750" fill="#f5f8fc" letter-spacing="-3">NoCap<span fill="#62dafa"> AI</span></text>
+<text x="45" y="180" font-family="Arial,sans-serif" font-size="16" fill="#aec2d8">Pause. Inspect. Then act.</text>
+<path d="M45 220H338" stroke="#2a4a6d"/><text x="45" y="249" font-family="Arial,sans-serif" font-size="11" fill="#81a7cb" letter-spacing="2">OFFLINE-FIRST · MULTILINGUAL · ANDROID</text>
+<g transform="translate(596 40)"><path d="M130 0L235 40V122C235 193 189 238 130 263C71 238 25 193 25 122V40Z" fill="#0e2239" stroke="url(#a)" stroke-width="3"/><path d="M130 25L210 56V120C210 174 176 209 130 231C84 209 50 174 50 120V56Z" fill="#173b5d" stroke="#4e9ec9" stroke-opacity=".55"/><path d="M95 128L118 151L168 95" fill="none" stroke="#7ee7ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="131" r="90" fill="none" stroke="#66cbf3" stroke-opacity=".16" stroke-dasharray="3 8"/></g>
+<path d="M572 300H865" stroke="#315473"/><circle cx="602" cy="300" r="4" fill="#5bd9f5"/><text x="617" y="304" font-family="monospace" font-size="10" fill="#8eabc6" letter-spacing="1">LOCAL ANALYSIS / NO CLOUD UPLOAD</text>
+</svg>
