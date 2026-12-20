@@ -8,7 +8,7 @@
 
 <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="88" alt="Animated Reze artwork" />
 &nbsp;&nbsp;&nbsp;
-<b><font size="6">D8v1d777</font></b>
+<b>D8v1d777</b>
 &nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-2.gif" width="88" alt="Animated Reze artwork" />
 
