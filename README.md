@@ -1,91 +1,140 @@
-<div align="center">
-  <p><sub>INDEPENDENT SOFTWARE BUILDER &nbsp;·&nbsp; INDIA</sub></p>
-  <h1>D8V1D777</h1>
-  <p><sub>LOCAL-FIRST SYSTEMS &nbsp;·&nbsp; THOUGHTFUL INTERFACES &nbsp;·&nbsp; REAL CONSTRAINTS</sub></p>
-</div>
-
----
-
-<table width="100%">
-  <tr>
-    <td width="19%" valign="top">
-      <p><strong>YOUR LIBRARY</strong></p>
-      <p>
-        ◉ &nbsp;<a href="#projects">Projects</a><br/>
-        ◷ &nbsp;<a href="#stack">The toolbox</a><br/>
-        ♡ &nbsp;<a href="#about">About</a>
-      </p>
-      <hr/>
-      <p><sub><strong>THE ROTATION</strong></sub></p>
-      <p>
-        <sub>01 &nbsp; <a href="https://github.com/D8v1d777/Duet.">DUET.</a></sub><br/>
-        <sub>02 &nbsp; <a href="https://github.com/D8v1d777/RAVEN">RAVEN</a></sub><br/>
-        <sub>03 &nbsp; <a href="https://github.com/D8v1d777/KAAGAZ-VAULT">KAAGAZ VAULT</a></sub><br/>
-        <sub>04 &nbsp; <a href="https://github.com/D8v1d777/nocap-ai">NOCAP AI</a></sub>
-      </p>
-      <hr/>
-      <p><sub><strong>LISTENING MODE</strong></sub></p>
-      <p><sub>DESKTOP<br/>ANDROID<br/>LOCAL AI<br/>OFFLINE WORKFLOWS</sub></p>
-      <p><sub><a href="https://github.com/D8v1d777?tab=repositories">ALL REPOSITORIES ↗</a></sub></p>
-    </td>
-    <td width="81%" valign="top">
-      <p><sub>CURATED PROJECTS &nbsp;·&nbsp; FOUR BUILDS</sub></p>
-      <h2 id="projects">On rotation</h2>
-      <p><sub>Different problem spaces. One rule: make the system work well within its real constraints.</sub></p>
-      <table width="100%" cellpadding="8">
-        <tr>
-          <td width="50%" valign="top">
-            <a href="https://github.com/D8v1d777/Duet."><img src="assets/album-duet.svg" alt="DUET project album cover with its original application mark and a vinyl record" width="100%"/></a>
-            <p><strong><a href="https://github.com/D8v1d777/Duet.">DUET.</a></strong><br/>
-            <sub>Native desktop log viewer for inspecting, filtering and searching large files.</sub><br/>
-            <sub>RUST &nbsp;·&nbsp; TAURI V2 &nbsp;·&nbsp; REACT &nbsp;·&nbsp; TYPESCRIPT</sub></p>
-          </td>
-          <td width="50%" valign="top">
-            <a href="https://github.com/D8v1d777/RAVEN"><img src="assets/album-raven.svg" alt="RAVEN project album cover using its existing Android launcher artwork and a vinyl record" width="100%"/></a>
-            <p><strong><a href="https://github.com/D8v1d777/RAVEN">RAVEN</a></strong><br/>
-            <sub>Android-first AI companion designed for local GGUF inference, remote providers and persistent conversation memory.</sub><br/>
-            <sub>KOTLIN &nbsp;·&nbsp; C++ &nbsp;·&nbsp; JNI &nbsp;·&nbsp; GGUF</sub></p>
-          </td>
-        </tr>
-        <tr>
-          <td width="50%" valign="top">
-            <a href="https://github.com/D8v1d777/KAAGAZ-VAULT"><img src="assets/album-kaagaz.svg" alt="KAAGAZ VAULT project album cover using its existing document library UI artwork and a vinyl record" width="100%"/></a>
-            <p><strong><a href="https://github.com/D8v1d777/KAAGAZ-VAULT">KAAGAZ VAULT</a></strong><br/>
-            <sub>Privacy-focused Android document vault with encrypted local storage and offline OCR. Device-level security validation is still in progress.</sub><br/>
-            <sub>KOTLIN &nbsp;·&nbsp; JETPACK COMPOSE &nbsp;·&nbsp; SQLITE</sub></p>
-          </td>
-          <td width="50%" valign="top">
-            <a href="https://github.com/D8v1d777/nocap-ai"><img src="assets/album-nocap.svg" alt="NOCAP AI project album cover using its existing Android application icon and a vinyl record" width="100%"/></a>
-            <p><strong><a href="https://github.com/D8v1d777/nocap-ai">NOCAP AI</a></strong><br/>
-            <sub>Offline-first Android scam-awareness app for multilingual message review and screenshot OCR.</sub><br/>
-            <sub>ANDROID &nbsp;·&nbsp; OCR &nbsp;·&nbsp; ENGLISH / HINDI / TELUGU</sub></p>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-
----
-
-<table width="100%" id="stack">
-  <tr>
-    <td width="24%" valign="top"><sub><strong>NOW BUILDING</strong></sub></td>
-    <td valign="top"><sub>Software that respects the device, the data and the person using it.</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><sub><strong>THE TOOLBOX</strong></sub></td>
-    <td valign="top"><sub>RUST &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; REACT &nbsp;·&nbsp; KOTLIN &nbsp;·&nbsp; ANDROID &nbsp;·&nbsp; SQLITE &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; LOCAL INFERENCE &nbsp;·&nbsp; LINUX</sub></td>
-  </tr>
-</table>
-
-## <span id="about">A little about the work</span>
-
-I like the space between how software works and how it feels to use. My interests sit around local processing, privacy boundaries, low-resource devices, large files, offline workflows and interfaces that make complex behaviour understandable.
-
-I prefer inspectable behaviour over impressive claims: clear states, recoverable failure paths, measurable performance and security claims supported by evidence.
+<!--
+  Spotify x Reze profile README
+  Replace every ALL_CAPS placeholder before publishing.
+  GitHub profile READMEs do not run custom CSS or JavaScript, so this version
+  uses GitHub-safe HTML tables, animated GIFs, images, and SVG progress bars.
+-->
 
 <div align="center">
-  <sub>BUILT WITH CURIOSITY. REFINED WITH INTENTION.</sub><br/>
-  <sub><a href="https://github.com/D8v1d777">GITHUB / D8V1D777 ↗</a></sub>
+
+  <img src="./assets/reze-gif-1.gif" width="92" alt="Animated Reze artwork" />
+  &nbsp;&nbsp;
+  <img src="./assets/reze-gif-2.gif" width="92" alt="Animated Reze artwork" />
+
+  # <span style="color:#1ed760">HEY, I'M D8v1d777</span>
+
+  ### A product-minded builder turning ideas into useful things.
+
+  <a href="https://github.com/D8v1d777"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
 </div>
+
+<br />
+
+<table align="center" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#081c15" width="28%" valign="top">
+
+<img src="./assets/reze-wallpaper.jpg" width="100%" alt="Reze artwork" />
+
+</td>
+<td bgcolor="#101010" width="72%" valign="top">
+
+<h3>▸ NOW PLAYING</h3>
+
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+<td width="86"><img src="https://placehold.co/180x180/1ed760/081c15?text=01" width="76" height="76" alt="Project one cover" /></td>
+<td>
+<b>NOCAP AI</b><br />
+<sub>D8v1d777 · selected track</sub><br /><br />
+<img src="https://quickchart.io/chart?width=700&height=40&c={type:'bar',data:{labels:[''],datasets:[{data:[62],backgroundColor:'#1ed760'}]},options:{plugins:{legend:{display:false}},scales:{x:{display:false},y:{display:false,min:0,max:100}}}}" width="100%" height="20" alt="Playback progress" />
+<sub>02:14 ━━━━━━━━━━━━━━━ 03:42</sub>
+</td>
+<td align="right" valign="middle"><a href="https://github.com/D8v1d777/nocap-ai">OPEN ↗</a></td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## <span style="color:#1ed760">Your projects, on repeat</span>
+
+<table width="100%" cellpadding="8" cellspacing="0">
+<tr>
+<td width="33%" valign="top" bgcolor="#161616">
+
+<img src="https://placehold.co/600x600/1ed760/081c15?text=PROJECT+01" width="100%" alt="Project one album cover" />
+
+### Project one
+A short one-line description of what this project does.
+
+`AI` `Product` `Growth`
+
+<a href="https://github.com/D8v1d777/nocap-ai">View project →</a>
+
+</td>
+<td width="33%" valign="top" bgcolor="#161616">
+
+<img src="https://placehold.co/600x600/1db954/081c15?text=PROJECT+02" width="100%" alt="Project two album cover" />
+
+### Project two
+A short one-line description of what this project does.
+
+`Web` `Design` `Commerce`
+
+<a href="https://github.com/D8v1d777/zonefashion">View project →</a>
+
+</td>
+<td width="33%" valign="top" bgcolor="#161616">
+
+<img src="https://placehold.co/600x600/179b4a/ffffff?text=PROJECT+03" width="100%" alt="Project three album cover" />
+
+### Project three
+A short one-line description of what this project does.
+
+`Android` `Game` `Kotlin`
+
+<a href="https://github.com/D8v1d777/death-island">View project →</a>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<table width="100%" cellpadding="16" cellspacing="0" bgcolor="#0b0b0b">
+<tr>
+<td width="55%" valign="top">
+
+## <span style="color:#1ed760">About the artist</span>
+
+I build **growth systems, product experiments, and useful software** and care about **clear UX and fast iteration**. Right now I’m exploring **new ways to turn ideas into shipped products**.
+
+- Current focus: `product and growth`
+- Open to: `interesting product collaborations`
+- Based in: `India`
+
+</td>
+<td width="45%" valign="top">
+
+<img src="./assets/reze-gif-1.gif" width="100%" alt="Reze animated visual" />
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<div align="center">
+
+### The stack I keep in rotation
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,postgres,git,figma&theme=dark" alt="Tech stack icons" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=D8v1d777&bg_color=0b0b0b&color=1ed760&line=1ed760&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+<br />
+
+<sub>Made with green pixels, late-night ideas, and a little chaos.</sub>
+
+</div>
+
+<!-- Optional pond effect: GitHub will not execute CSS/JS in profile READMEs.
+     The dark panels, green edge palette, animated GIFs, and image-based activity
+     graph preserve the same mood without unsupported custom code. -->
