@@ -79,7 +79,6 @@ That has led me through several different problem spaces: privacy-aware mobile a
 
 [FocusDesk](https://github.com/D8v1d777/FocusDesk) — a desktop productivity workspace exploring scheduling, focus sessions, tasks, and personal analytics.
 
-[Medusa](https://github.com/D8v1d777/Medusa) and [PhantomFrame](https://github.com/D8v1d777/Phantom) explore defensive security workflows and browser-side image processing.
 
 ## Technical range
 
