@@ -39,7 +39,9 @@
 <b>NOCAP AI</b><br />
 <sub>D8v1d777 · selected track</sub><br /><br />
 <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/progress.svg" width="100%" height="20" alt="Playback progress" />
-<sub>02:14 ━━━━━━━━━━━━━━━ 03:42</sub>
+<sub>02:14 ━━━━━━━━━━━━━━━ 03:42</sub><br />
+<br />
+<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9"><b>▶ PLAY ANIME LO-FI ON SPOTIFY</b></a>
 </td>
 <td align="right" valign="middle"><a href="https://github.com/D8v1d777/nocap-ai">OPEN ↗</a></td>
 </tr>
@@ -135,6 +137,5 @@ I build **growth systems, product experiments, and useful software** and care ab
 
 </div>
 
-<!-- Optional pond effect: GitHub will not execute CSS/JS in profile READMEs.
-     The dark panels, green edge palette, animated GIFs, and image-based activity
-     graph preserve the same mood without unsupported custom code. -->
+<!-- GitHub profile READMEs do not execute JavaScript, audio, iframes, or autoplay.
+     The PLAY button above opens the soundtrack externally on Spotify. -->
