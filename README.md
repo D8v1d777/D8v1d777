@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-spotify-banner.png" width="100%" alt="Reze wallpaper with a Spotify-style lo-fi player. Click to open the soundtrack on Spotify." />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-mosaic.png" width="72%" alt="Reze artwork split into a square mosaic of green-framed tiles. Click to open the soundtrack on Spotify." />
 </a>
 
 <br />
@@ -19,6 +19,12 @@
 <sub>growth systems · product experiments · useful software</sub>
 
 </div>
+
+<br />
+
+<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-spotify-banner.png" width="100%" alt="Reze wallpaper with a Spotify-style lo-fi player. Click to open the soundtrack on Spotify." />
+</a>
 
 <br />
 
