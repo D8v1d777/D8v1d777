@@ -9,7 +9,7 @@
 
 <p align="center">
   I build software across platforms — from local-first Android and AI systems to native desktop tools<br/>
-  and thoughtful productivity applications.
+  with a focus on thoughtful engineering and digital craft.
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 My interests sit where engineering and visual direction meet. I like taking a system apart, understanding its constraints, and rebuilding it into something that is both technically legible and considered as a product.
 
-That has led me through several problem spaces: privacy-aware mobile apps, local model runtimes, high-performance desktop tooling, and productivity software. The common thread is curiosity about how things work — and how they should feel to use.
+That has led me through several problem spaces: privacy-aware mobile apps, local model runtimes, and high-performance desktop tooling. The common thread is curiosity about how things work — and how they should feel to use.
 
 ## Selected work
 
@@ -59,10 +59,6 @@ That has led me through several problem spaces: privacy-aware mobile apps, local
   </tr>
 </table>
 
-### Other software
-
-[FocusDesk](https://github.com/D8v1d777/FocusDesk) — a desktop productivity workspace exploring scheduling, focus sessions, tasks, and personal analytics.
-
 ## Technical range
 
 <p align="center">
@@ -77,7 +73,7 @@ That has led me through several problem spaces: privacy-aware mobile apps, local
   <img src="https://img.shields.io/badge/Linux-151515?style=flat-square&logo=linux&logoColor=white" />
 </p>
 
-I choose tools for the problem and the runtime, not to fill a badge wall. My repository work currently spans application architecture, mobile development, local inference, desktop integration, and productivity software.
+I choose tools for the problem and the runtime, not to fill a badge wall. My repository work currently spans application architecture, mobile development, local inference, and desktop integration.
 
 ## Working principles
 
