@@ -16,9 +16,9 @@
 
 <br />
 
-<table width="100%" border="1" bordercolor="#1ed760" cellpadding="16" cellspacing="0" bgcolor="#081c15">
+<table width="100%" border="1" bordercolor="#46515a" cellpadding="16" cellspacing="0" bgcolor="#101418">
 <tr>
-<td width="72%" valign="middle">
+<td width="100%" valign="middle">
 
 <b>NOW PLAYING</b><br />
 <sub>anime lo-fi beats · late-night build session</sub><br /><br />
@@ -29,19 +29,8 @@
 <a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9"><b>▶ PLAY THE PLAYLIST ON SPOTIFY</b></a>
 
 </td>
-<td width="28%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="125" alt="Animated Reze artwork" />
-
-</td>
 </tr>
 </table>
-
-<br />
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-piece-1.png" width="72%" alt="First section of the Reze artwork" />
-</p>
 
 <br />
 
@@ -92,19 +81,13 @@
 
 <br />
 
-<p align="right">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-piece-2.png" width="58%" alt="Second section of the Reze artwork" />
-</p>
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/pond-ripples.svg" width="100%" alt="Minimal dark ripple divider" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/pond-ripples.svg" width="100%" alt="Green pond ripple visual divider" />
-
-<br />
-
-<table width="100%" border="1" bordercolor="#1ed760" cellpadding="16" cellspacing="0" bgcolor="#07110c">
+<table width="100%" border="1" bordercolor="#46515a" cellpadding="16" cellspacing="0" bgcolor="#101418">
 <tr>
-<td width="64%" valign="top">
+<td width="100%" valign="top">
 
 ### about the artist
 
@@ -114,19 +97,8 @@ I build growth systems, product experiments, and useful software. I care about c
 <sub>product · growth · creative technology</sub>
 
 </td>
-<td width="36%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-2.gif" width="150" alt="Animated Reze artwork" />
-
-</td>
 </tr>
 </table>
-
-<br />
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-piece-3.png" width="68%" alt="Third section of the Reze artwork" />
-</p>
 
 <br />
 
