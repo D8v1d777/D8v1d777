@@ -7,9 +7,9 @@
 
 <div align="center">
 
-  <img src="./assets/reze-gif-1.gif" width="92" alt="Animated Reze artwork" />
+  <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="92" alt="Animated Reze artwork" />
   &nbsp;&nbsp;
-  <img src="./assets/reze-gif-2.gif" width="92" alt="Animated Reze artwork" />
+  <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-2.gif" width="92" alt="Animated Reze artwork" />
 
   # <span style="color:#1ed760">HEY, I'M D8v1d777</span>
 
@@ -25,7 +25,7 @@
 <tr>
 <td bgcolor="#081c15" width="28%" valign="top">
 
-<img src="./assets/reze-wallpaper.jpg" width="100%" alt="Reze artwork" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-wallpaper.jpg" width="100%" alt="Reze artwork" />
 
 </td>
 <td bgcolor="#101010" width="72%" valign="top">
@@ -34,11 +34,11 @@
 
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
-<td width="86"><img src="https://placehold.co/180x180/1ed760/081c15?text=01" width="76" height="76" alt="Project one cover" /></td>
+<td width="86"><img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-nocap.svg" width="76" height="76" alt="NOCAP AI album cover" /></td>
 <td>
 <b>NOCAP AI</b><br />
 <sub>D8v1d777 · selected track</sub><br /><br />
-<img src="https://quickchart.io/chart?width=700&height=40&c={type:'bar',data:{labels:[''],datasets:[{data:[62],backgroundColor:'#1ed760'}]},options:{plugins:{legend:{display:false}},scales:{x:{display:false},y:{display:false,min:0,max:100}}}}" width="100%" height="20" alt="Playback progress" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/progress.svg" width="100%" height="20" alt="Playback progress" />
 <sub>02:14 ━━━━━━━━━━━━━━━ 03:42</sub>
 </td>
 <td align="right" valign="middle"><a href="https://github.com/D8v1d777/nocap-ai">OPEN ↗</a></td>
@@ -57,10 +57,10 @@
 <tr>
 <td width="33%" valign="top" bgcolor="#161616">
 
-<img src="https://placehold.co/600x600/1ed760/081c15?text=PROJECT+01" width="100%" alt="Project one album cover" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-nocap.svg" width="100%" alt="NOCAP AI album cover" />
 
-### Project one
-A short one-line description of what this project does.
+### NOCAP AI
+AI-powered product experiments and tools.
 
 `AI` `Product` `Growth`
 
@@ -69,10 +69,10 @@ A short one-line description of what this project does.
 </td>
 <td width="33%" valign="top" bgcolor="#161616">
 
-<img src="https://placehold.co/600x600/1db954/081c15?text=PROJECT+02" width="100%" alt="Project two album cover" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-duet.svg" width="100%" alt="DUET album cover" />
 
-### Project two
-A short one-line description of what this project does.
+### DUET.
+A creative web experience built for visual discovery.
 
 `Web` `Design` `Commerce`
 
@@ -81,10 +81,10 @@ A short one-line description of what this project does.
 </td>
 <td width="33%" valign="top" bgcolor="#161616">
 
-<img src="https://placehold.co/600x600/179b4a/ffffff?text=PROJECT+03" width="100%" alt="Project three album cover" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/album-kaagaz.svg" width="100%" alt="KAAGAZ VAULT album cover" />
 
-### Project three
-A short one-line description of what this project does.
+### KAAGAZ VAULT
+A document-focused vault for keeping important information organized.
 
 `Android` `Game` `Kotlin`
 
@@ -111,7 +111,7 @@ I build **growth systems, product experiments, and useful software** and care ab
 </td>
 <td width="45%" valign="top">
 
-<img src="./assets/reze-gif-1.gif" width="100%" alt="Reze animated visual" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="100%" alt="Reze animated visual" />
 
 </td>
 </tr>
