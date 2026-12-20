@@ -6,11 +6,7 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="88" alt="Animated Reze artwork" />
-&nbsp;&nbsp;&nbsp;
 <b>D8v1d777</b>
-&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-2.gif" width="88" alt="Animated Reze artwork" />
 
 <br />
 
@@ -21,6 +17,10 @@
 <br />
 
 <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-piece-2.png" width="100%" alt="Middle third of the Reze artwork" />
+
+<div align="right">
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="110" alt="Animated Reze artwork" />
+</div>
 
 <br />
 
@@ -93,7 +93,7 @@ I build growth systems, product experiments, and useful software. I care about c
 </td>
 <td width="40%" valign="top" align="center">
 
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-1.gif" width="170" alt="Animated Reze artwork" />
+<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-gif-2.gif" width="170" alt="Animated Reze artwork" />
 
 </td>
 </tr>
@@ -109,6 +109,6 @@ I build growth systems, product experiments, and useful software. I care about c
 
 <br /><br />
 
-<sub>The banner is a static composite because GitHub does not run page backgrounds, CSS, JavaScript, audio, autoplay, or iframe embeds inside profile READMEs.</sub>
+<sub>The Reze visuals are static image layers and animated GIFs because GitHub does not run page backgrounds, CSS, JavaScript, audio, autoplay, or iframe embeds inside profile READMEs.</sub>
 
 </div>
