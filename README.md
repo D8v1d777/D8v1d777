@@ -20,12 +20,6 @@
 
 <br />
 
-<a href="https://open.spotify.com/playlist/1fXgl2j1GzlCOmNyU0yBZ9">
-<img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-spotify-banner.png" width="100%" alt="Reze wallpaper with a Spotify-style lo-fi player. Click to open the soundtrack on Spotify." />
-</a>
-
-<br />
-
 <img src="https://raw.githubusercontent.com/D8v1d777/D8v1d777/main/assets/reze-piece-2.png" width="100%" alt="Middle third of the Reze artwork" />
 
 <br />
