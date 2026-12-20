@@ -4,12 +4,12 @@
 
 <p align="center">
   <strong>DAVID</strong><br/>
-  <sub>SOFTWARE ENGINEERING&nbsp; · &nbsp;APPLIED AI&nbsp; · &nbsp;SECURITY&nbsp; · &nbsp;DIGITAL CRAFT</sub>
+  <sub>SOFTWARE ENGINEERING&nbsp; · &nbsp;APPLIED AI&nbsp; · &nbsp;SYSTEMS&nbsp; · &nbsp;DIGITAL CRAFT</sub>
 </p>
 
 <p align="center">
-  I build across the stack — from local-first Android and AI systems to native desktop software,<br/>
-  security tooling, and expressive web experiences.
+  I build software across platforms — from local-first Android and AI systems to native desktop tools<br/>
+  and thoughtful productivity applications.
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 My interests sit where engineering and visual direction meet. I like taking a system apart, understanding its constraints, and rebuilding it into something that is both technically legible and considered as a product.
 
-That has led me through several different problem spaces: privacy-aware mobile apps, local model runtimes, security assessment, high-performance desktop tooling, and interface-led commerce experiences. The common thread is curiosity about how things work — and how they should feel to use.
+That has led me through several problem spaces: privacy-aware mobile apps, local model runtimes, high-performance desktop tooling, and productivity software. The common thread is curiosity about how things work — and how they should feel to use.
 
 ## Selected work
 
@@ -37,48 +37,31 @@ That has led me through several different problem spaces: privacy-aware mobile a
       <br/><sub>RUST · TAURI V2 · REACT · TYPESCRIPT</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/D8v1d777/Bikini"><img src="assets/bikini-card.svg" alt="Solun editorial storefront artwork" width="100%" /></a>
-      <h3><a href="https://github.com/D8v1d777/Bikini">02 / BIKINI — SOLUN</a></h3>
-      An editorial commerce experience with collection browsing, product detail, cart, checkout, wishlist, and journal surfaces. A place to explore the relationship between brand language and interface design.
-      <br/><sub>REACT 19 · TYPESCRIPT · TAILWIND CSS · ROUTING</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/D8v1d777/RAVEN"><img src="https://raw.githubusercontent.com/D8v1d777/RAVEN/main/docs/branding/raven-avatar.png" alt="RAVEN project artwork" width="100%" /></a>
-      <h3><a href="https://github.com/D8v1d777/RAVEN">03 / RAVEN</a></h3>
+      <h3><a href="https://github.com/D8v1d777/RAVEN">02 / RAVEN</a></h3>
       An Android-first AI companion exploring local and hosted model providers, persistent conversation memory, and user control over where inference happens.
       <br/><sub>ANDROID · LOCAL AI · MODEL PROVIDERS</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/D8v1d777/KAAGAZ-VAULT"><img src="https://raw.githubusercontent.com/D8v1d777/KAAGAZ-VAULT/main/docs/images/vault-hero.svg" alt="Kaagaz Vault project artwork" width="100%" /></a>
-      <h3><a href="https://github.com/D8v1d777/KAAGAZ-VAULT">04 / KAAGAZ VAULT</a></h3>
-      A privacy-focused Android document vault exploring encrypted local storage, offline OCR, and human-reviewed extraction. Active development; device-level security validation remains part of the work.
-      <br/><sub>KOTLIN · JETPACK COMPOSE · SQLITE · ANDROID</sub>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/D8v1d777/nocap-ai"><img src="assets/nocap-card.svg" alt="NoCap AI project artwork" width="100%" /></a>
-      <h3><a href="https://github.com/D8v1d777/nocap-ai">05 / NOCAP AI</a></h3>
-      An offline-first scam-awareness app for Indian messages. It explores multilingual analysis, screenshot OCR, and privacy-preserving checks on Android.
-      <br/><sub>ANDROID · ONNX · WEBASSEMBLY · OCR</sub>
+      <a href="https://github.com/D8v1d777/KAAGAZ-VAULT"><img src="https://raw.githubusercontent.com/D8v1d777/KAAGAZ-VAULT/main/docs/images/vault-hero.svg" alt="Kaagaz Vault project artwork" width="100%" /></a>
+      <h3><a href="https://github.com/D8v1d777/KAAGAZ-VAULT">03 / KAAGAZ VAULT</a></h3>
+      A privacy-focused Android document vault exploring encrypted local storage, offline OCR, and human-reviewed extraction. Active development; device-level security validation remains part of the work.
+      <br/><sub>KOTLIN · JETPACK COMPOSE · SQLITE · ANDROID</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/D8v1d777/Medusa"><img src="assets/medusa-card.svg" alt="Medusa security tooling artwork" width="100%" /></a>
-      <h3><a href="https://github.com/D8v1d777/Medusa">06 / MEDUSA</a></h3>
-      A modular command-line security assessment project covering web, network, and Active Directory scopes, with configurable checks and report-oriented workflows.
-      <br/><sub>PYTHON · SECURITY ENGINEERING · CLI</sub>
+      <a href="https://github.com/D8v1d777/nocap-ai"><img src="assets/nocap-card.svg" alt="NoCap AI project artwork" width="100%" /></a>
+      <h3><a href="https://github.com/D8v1d777/nocap-ai">04 / NOCAP AI</a></h3>
+      An offline-first scam-awareness app for Indian messages. It explores multilingual analysis, screenshot OCR, and privacy-preserving checks on Android.
+      <br/><sub>ANDROID · ONNX · OCR · LOCAL PROCESSING</sub>
     </td>
   </tr>
 </table>
 
-### Other experiments
-
-[PhantomFrame](https://github.com/D8v1d777/Phantom) — browser-based image and steganography experiments, with client-side processing.
+### Other software
 
 [FocusDesk](https://github.com/D8v1d777/FocusDesk) — a desktop productivity workspace exploring scheduling, focus sessions, tasks, and personal analytics.
-
 
 ## Technical range
 
@@ -94,7 +77,7 @@ That has led me through several different problem spaces: privacy-aware mobile a
   <img src="https://img.shields.io/badge/Linux-151515?style=flat-square&logo=linux&logoColor=white" />
 </p>
 
-I choose tools for the problem and the runtime, not to fill a badge wall. My repository work currently spans application architecture, frontend systems, mobile development, local inference, desktop integration, and defensive security utilities.
+I choose tools for the problem and the runtime, not to fill a badge wall. My repository work currently spans application architecture, mobile development, local inference, desktop integration, and productivity software.
 
 ## Working principles
 
